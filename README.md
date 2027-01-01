@@ -53,11 +53,17 @@ Power BI | Python | Data Visualization
 - CCC
 - Tally ERP 9 / Tally Prime
 
-## 📫 Connect With Me
+## 🌐 Connect With Me
 
-📧 Email: 23ci2020037@gmail.com
+<p align="left">
+  <a href="https://www.linkedin.com/in/niyati-patel-347063373/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+</p>
 
-💻 GitHub: [23ci2020037-afk](https://github.com/23ci2020037-afk)
+📧 Email: patelniyatip@gmail.com
+
+💻 GitHub: https://github.com/23ci2020037-afk
 
 ---
 
