@@ -17,22 +17,15 @@ I enjoy learning new technologies, analyzing data, solving problems, and buildin
 - 📈 Exploring Power BI and Data Visualization.
 - 🌱 Always learning and improving my skills.
 
-🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-Languages: Python, PHP, C, HTML
+**Languages:** Python, PHP, C, HTML
 
-Data Analytics: SQL, Excel, Power BI, Tableau
+**Data Analytics:** SQL, Excel, Power BI, Tableau
 
-Libraries: Pandas, NumPy, Matplotlib, Seaborn
+**Libraries:** Pandas, NumPy, Matplotlib, Seaborn
 
-Tools: MySQL, VS Code, Flask
-
-### 📖 Currently Learning
-
-- Artificial Intelligence
-- Machine Learning
-- Advanced Python
-
+**Tools:** MySQL, VS Code, Flask
 
 ## 📚 Currently Learning
 
@@ -60,6 +53,8 @@ Power BI | Python | Data Visualization
 - CCC
 - Tally ERP 9 / Tally Prime
 
+**Keep Learning | Keep Building | Keep Growing 🚀**
+
 ## 🌐 Connect With Me
 
 <p align="left">
@@ -68,7 +63,7 @@ Power BI | Python | Data Visualization
   </a>
 </p>
 
-📧 Email: patelniyatip@gmail.com
+📧 Email: 23ci2020037@gmail.com
 
 💻 GitHub: https://github.com/bulidwithniyati
 
