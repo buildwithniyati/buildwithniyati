@@ -63,7 +63,7 @@ Power BI | Python | Data Visualization
 
 📧 Email: patelniyatip@gmail.com
 
-💻 GitHub: https://github.com/23ci2020037-afk
+💻 GitHub: https://github.com/bulidwithniyati
 
 ---
 
